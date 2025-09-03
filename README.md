@@ -1,0 +1,1 @@
+In this project, I performed exploratory data analysis on Diwali sales data to find customer buying behavior and product preferences. The raw data was cleaned and transformed using Pandas, and key trends were visualized with Matplotlib and Seaborn. This work led to actionable business insights on gender-wise spending, age group trends, and product category sales.
